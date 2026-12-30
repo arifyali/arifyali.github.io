@@ -13,7 +13,7 @@ quarto preview portfolio
 The current website lives in `portfolio/`:
 
 - Edit `.qmd` pages for content, including `writing.qmd` for LinkedIn, Substack, or local article links.
-- Edit `portfolio/theme.scss` for styling.
+- Edit `portfolio/theme.scss` for styling. The cream and green palette follows the CausAli logo in `portfolio/assets/causali-logo.webp`; Manrope is self-hosted in `portfolio/assets/fonts/` with its SIL Open Font License.
 - Edit `portfolio/_quarto.yml` for navigation and site configuration.
 - Keep unfinished articles marked as drafts. The supplied article template is explicitly excluded from rendering.
 

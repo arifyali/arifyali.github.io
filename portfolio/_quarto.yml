@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/
   render:
     - "*.qmd"
     - "posts/**/*.qmd"
@@ -10,9 +12,12 @@ website:
   site-url: https://arifyali.com
   draft-mode: gone
   title: "Arif Ali"
+  favicon: assets/causali-logo.webp
   description: "Applied machine learning, causal inference, experimentation, and decision systems."
   navbar:
     background: light
+    logo: assets/causali-logo.webp
+    logo-alt: "CausAli — Arif Ali"
     left:
       - text: Home
         href: index.qmd
@@ -31,6 +36,7 @@ website:
 format:
   html:
     theme: [cosmo, theme.scss]
+    css: brand-fonts.css
     toc: false
     lang: en
     respect-user-color-scheme: false
