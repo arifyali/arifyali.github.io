@@ -1,0 +1,135 @@
+[
+  {
+    "objectID": "writing.html",
+    "href": "writing.html",
+    "title": "Writing",
+    "section": "",
+    "text": "Notes on data science, systems, and working well.\nI write about building useful models, making analysis reusable, and navigating a career in data science. These posts bring together lessons from the technical work and the collaboration around it."
+  },
+  {
+    "objectID": "writing.html#selected-writing",
+    "href": "writing.html#selected-writing",
+    "title": "Writing",
+    "section": "Selected writing",
+    "text": "Selected writing\nPublished on LinkedIn. Titles are shortened for this index; each link leads to the original post.\n\n\nLinkedIn · May 2026 · Data infrastructure\n\n\nBuilding shared infrastructure for the next team\nLessons from R and Python stacks: separating analysis from orchestration and designing for changing teams and workflows.\n\n\n\n\nLinkedIn · April 2026 · Data science systems\n\n\nFrom a model to a system others can build on\nThe difference between automating your own work and building something teammates can extend, maintain, and use independently.\n\n\n\n\nLinkedIn · April 2026 · Data science systems\n\n\nThe value of a runbook\nWhy operational documentation preserves the assumptions and decisions that code alone cannot explain.\n\n\n\n\nLinkedIn · March 2026 · Data science practice\n\n\nSQL is not a personality trait\nA case for defining data science work through problem framing, reusable systems, and judgment rather than a preferred stack.\n\n\n\n\nLinkedIn · February 2026 · Statistical methods\n\n\nRelearning linear regression by building a guide\nRevisiting regression fundamentals through a primer and a worked example using consumer complaint data.\n\n\n\n\nLinkedIn · October 2026 · Open source · Career development\n\n\nBuilding an evidence-driven career coach\nIntroducing a skill that connects meeting preparation, feedback, accomplishments, and career goals in a persistent workflow."
+  },
+  {
+    "objectID": "writing.html#more-on-linkedin",
+    "href": "writing.html#more-on-linkedin",
+    "title": "Writing",
+    "section": "More on LinkedIn",
+    "text": "More on LinkedIn\n\n\nPeople, domain, and growth\nDecember 2026 · Career reflections\nLeaving Amazon: the patterns that travel\nJune 2026 · Career reflections\nTen years in: what I’ve changed my mind about\nMay 2026 · Career reflections\nDocumentation as self-defense\nApril 2026 · Career development\nMy professional reading stack\nMarch 2026 · Learning\nData scientists and product managers as collaborators\nMarch 2026 · Collaboration\nIn defense of using an IDE for analysis\nMarch 2026 · Data science workflows\nTips on productive one-on-ones\nFebruary 2026 · Career development\nClear writing is a data science skill\nFebruary 2026 · Communication\nThe elegance of simple solutions\nFebruary 2026 · Data science practice\nWhy linear regression still matters\nJanuary 2026 · Statistical methods\nUsing AI as an IC\nJanuary 2026 · AI-assisted workflows"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Selected projects and collaborations outside proprietary employer work."
+  },
+  {
+    "objectID": "projects.html#earlier-work",
+    "href": "projects.html#earlier-work",
+    "title": "Projects",
+    "section": "Earlier work",
+    "text": "Earlier work\n\n\n2020 · Civic technology · R Shiny\n\n\nBallot-dropoff locator\nA prototype for locating mail-in ballot dropoff sites, followed by collaboration with volunteers through Tech for Campaigns.\nRead the project overview →\n\n\nFuture open-source projects and reproducible analyses will appear here when they are ready to share."
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience",
+    "section": "",
+    "text": "Nearly a decade of industry experience spanning applied machine learning, statistical inference, experimentation, analytics, and decision systems."
+  },
+  {
+    "objectID": "experience.html#signifyd",
+    "href": "experience.html#signifyd",
+    "title": "Experience",
+    "section": "Signifyd",
+    "text": "Signifyd\nSenior Data Scientist · November 2026–Present\nApplied Decision Science\nMy work focuses on machine learning and risk decisioning in e-commerce, including:\n\nApplied machine learning and risk decisioning.\nModel evaluation and lifecycle management.\nFeature engineering and experimentation.\nData science workflow automation and standardization."
+  },
+  {
+    "objectID": "experience.html#amazon",
+    "href": "experience.html#amazon",
+    "title": "Experience",
+    "section": "Amazon",
+    "text": "Amazon\nData Scientist · January 2017–June 2026\nApproximately nine years across multiple organizations and business domains:\n\nAmazon Advertising: experimentation, measurement, and causal inference.\nAmazon Care: healthcare analytics and applied data science.\nDigital customer experience and support: analytics.\nAWS Hardware Engineering: analytics and data science.\nTransaction Risk Management Systems: risk analytics."
+  },
+  {
+    "objectID": "experience.html#technical-expertise",
+    "href": "experience.html#technical-expertise",
+    "title": "Experience",
+    "section": "Technical expertise",
+    "text": "Technical expertise\n\nApplied machine learning and statistical modeling.\nExperimental design and A/B testing.\nCausal inference and observational studies.\nModel evaluation and lifecycle management.\nData science infrastructure and automation.\n\nLanguages and distributed computing: Python, R, SQL, PySpark, and Spark SQL.\nPlatforms: AWS and Databricks.\nConnect with me on LinkedIn →"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I’m Arif Ali, a Seattle-based Senior Data Scientist with a strong statistical foundation and experience across industries, analytical methods, and decision systems.\nI currently work in Applied Decision Science at Signifyd, focused on machine learning and risk decisioning in e-commerce. Previously, I spent approximately nine years at Amazon across advertising, healthcare, customer experience, AWS hardware engineering, and transaction risk management.\nMy interests increasingly center on building scalable data science systems, improving model development workflows, and bridging the gap between statistical methodology and production machine learning."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\nGeorgetown University\nMaster of Science in Analytics\nUniversity of California, Berkeley\nBachelor of Arts in Statistics"
+  },
+  {
+    "objectID": "about.html#research-and-professional-interests",
+    "href": "about.html#research-and-professional-interests",
+    "title": "About",
+    "section": "Research and professional interests",
+    "text": "Research and professional interests\n\nScalable machine learning and decision systems.\nPractical applications of causal inference.\nReproducible experimentation frameworks.\nAutomation of data science workflows.\nMachine learning applications in healthcare, fintech, and commerce.\n\nView my experience →"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Let’s connect.\n\nFor professional conversations and questions about my work, find me on LinkedIn.\nFor code and open-source work, visit my GitHub profile."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Turning data into better decisions.",
+    "section": "",
+    "text": "Data science & decision systems\n\n\n\n\nI’m Arif Ali, a Seattle-based Senior Data Scientist with nearly a decade of experience across applied machine learning, statistical inference, experimentation, and decision systems.\n\n\nExplore my experience Get in touch →"
+  },
+  {
+    "objectID": "index.html#a-practical-perspective-on-data-science",
+    "href": "index.html#a-practical-perspective-on-data-science",
+    "title": "Turning data into better decisions.",
+    "section": "A practical perspective on data science",
+    "text": "A practical perspective on data science\n\n\n\nModels, evidence, and decisions\nMy work spans machine learning, experimentation, and causal inference across commerce, advertising, healthcare, and customer experience.\n\n\n\nSystems that support the work\nI’m increasingly focused on scalable data science systems, better model development workflows, and the connection between statistical methodology and production machine learning."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Turning data into better decisions.",
+    "section": "Selected work",
+    "text": "Selected work\n\n\nStatistics · Educational resource\n\n\nNo-Nonsense Linear Regression\nA linear regression primer paired with a Python notebook using CFPB consumer complaint data. Covers estimation, assumptions, diagnostics, and regularization.\nView repository →\n\n\n\n\nPython · Experimentation · In development\n\n\nNo-Nonsense Experiment Analysis\nA Python companion library for experimental data analysis, designed around a workflow from data preparation to statistical analysis and reporting. Components are being developed incrementally.\nView repository →\n\n\nExplore all projects →"
+  },
+  {
+    "objectID": "index.html#notes-from-practice",
+    "href": "index.html#notes-from-practice",
+    "title": "Turning data into better decisions.",
+    "section": "Notes from practice",
+    "text": "Notes from practice\nWriting on building useful data science systems and making the work easier to share.\n\n\nLinkedIn · April 2026 · Data science systems\n\n\nFrom a model to a system others can build on\nThe difference between automating your own work and building something teammates can extend, maintain, and use independently.\n\n\n\n\nLinkedIn · April 2026 · Data science systems\n\n\nThe value of a runbook\nWhy operational documentation preserves the assumptions and decisions that code alone cannot explain.\n\n\nExplore all writing →"
+  },
+  {
+    "objectID": "projects/ballot-dropoff.html",
+    "href": "projects/ballot-dropoff.html",
+    "title": "Ballot-dropoff locator",
+    "section": "",
+    "text": "2020 · Personal project and volunteer collaboration\nI prototyped a mail-in ballot dropoff tool in R Shiny during the 2020 election. I subsequently worked with volunteers through Tech for Campaigns to develop it into a fuller product.\nThis project was documented on the original version of my personal website. A more detailed case study will be added after reviewing the available public materials."
+  },
+  {
+    "objectID": "projects/ballot-dropoff.html#project-reference",
+    "href": "projects/ballot-dropoff.html#project-reference",
+    "title": "Ballot-dropoff locator",
+    "section": "Project reference",
+    "text": "Project reference\nTech for Campaigns: Open-sourcing our ballot dropoff locator tool\nThe linked article is a historical reference; the original tool’s current availability has not been verified.\n← All projects"
+  }
+]
