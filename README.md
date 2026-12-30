@@ -29,6 +29,14 @@ Rendered files go to `portfolio/_site/`, which is ignored by Git. Python or R is
 
 Read [WRITING_STYLE.md](WRITING_STYLE.md) before changing page copy or article summaries. It covers Arif’s voice, examples, factual boundaries, and the LinkedIn posts used as references. [AGENTS.md](AGENTS.md) directs coding agents to the same guide.
 
+## CausAli on Substack
+
+[arifyali.com/causali](https://arifyali.com/causali) redirects to [causali.substack.com](https://causali.substack.com/). The Writing page uses the `/causali` link. `netlify.toml` also forwards paths below it, so a future link such as `/causali/p/post-slug` keeps its path when redirecting to Substack.
+
+Both rules use temporary HTTP 302 redirects so the destination can change later. To update it, edit the `to` values in both rules and push to `main`. Netlify handles these redirects; a plain Quarto preview does not.
+
+If the publication gains traction, the intended next address is `causali.arifyali.com`. Set up that custom domain through Substack first, then update the redirect destinations. The current setup uses the existing Netlify site without DNS changes.
+
 ## Publish an update
 
 After editing and previewing the site on `main`:

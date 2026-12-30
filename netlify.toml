@@ -3,3 +3,14 @@
 [build]
   command = "bash scripts/netlify-build.sh"
   publish = "portfolio/_site"
+
+# Temporary redirects keep the public links flexible for a future custom domain.
+[[redirects]]
+  from = "/causali"
+  to = "https://causali.substack.com/"
+  status = 302
+
+[[redirects]]
+  from = "/causali/*"
+  to = "https://causali.substack.com/:splat"
+  status = 302

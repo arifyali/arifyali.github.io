@@ -60,7 +60,7 @@ Use these as examples of specificity and rhythm. Write for the page rather than 
 - Keep employer material public and non-proprietary. Do not invent metrics, publications, credentials, or endorsements.
 - Distinguish shipped work from prototypes, work in development, and ideas. Add placeholders or ask when information is missing.
 - Describe Career Coach Skill as a software project. Coaching, consulting, or other services should be advertised only when Arif confirms they are active.
-- Link an external article to its original publication. Do not imply it is hosted locally or that a future Substack is already active.
+- Link an external article to its original publication. Use `/causali` for the CausAli publication link; it currently redirects to the supplied Substack. Announce new articles or a publishing cadence only when confirmed.
 
 ## Before publishing
 

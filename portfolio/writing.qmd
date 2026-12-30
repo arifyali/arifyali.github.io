@@ -1,6 +1,6 @@
 ---
 title: Writing
-description-meta: "Arif Ali’s writing on data science, shared infrastructure, and career development, published on LinkedIn."
+description-meta: "Arif Ali’s writing on data science, shared infrastructure, and career development, with links to LinkedIn and CausAli on Substack."
 ---
 
 ::: {.lead}
@@ -8,6 +8,12 @@ Notes on data science and the work around it.
 :::
 
 I write about building models and shared tools, and about the decisions that come with a career in data science. Some posts are technical. Others are about things I've changed my mind about.
+
+## CausAli
+
+CausAli is my Substack. I plan to use it for future writing on data science and the work around it.
+
+[Visit CausAli on Substack →](/causali)
 
 ## Selected writing
 
