@@ -13,7 +13,7 @@ Before that, I spent over nine years at Amazon across advertising, healthcare, c
 
 ## How I think about the work
 
-I've built shared tools in both R and Python. One lesson I keep coming back to: a system needs to be usable by someone who wasn't there when it was built. That means paying attention to documentation and making the code easy to extend.
+I'm increasingly using AI-assisted development tools to build. My experience with shared tools in R and Python has shaped what I look for in the result: code other people can understand and extend, with the assumptions written down.
 
 Keeping analytical logic separate from orchestration is one way I've approached that. Teams and tools change. I want the systems I build to leave room for that.
 

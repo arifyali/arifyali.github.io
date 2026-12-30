@@ -25,6 +25,10 @@ quarto render portfolio
 
 Rendered files go to `portfolio/_site/`, which is ignored by Git. Python or R is needed only when executing an article that uses that runtime. Execute computational articles locally and commit their Quarto `_freeze` results so routine Netlify builds can reuse them without installing those environments.
 
+## Content and voice
+
+Read [WRITING_STYLE.md](WRITING_STYLE.md) before changing page copy or article summaries. It covers Arif’s voice, examples, factual boundaries, and the LinkedIn posts used as references. [AGENTS.md](AGENTS.md) directs coding agents to the same guide.
+
 ## Publish an update
 
 After editing and previewing the site on `main`:
