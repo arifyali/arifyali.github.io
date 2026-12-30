@@ -14,6 +14,14 @@ Published on LinkedIn. Titles are shortened for this index; each link leads to t
 
 ::: {.editorial-row}
 ::: {.meta}
+LinkedIn · October 2026 · Open source · Career development
+:::
+### [Building an evidence-driven career coach](https://www.linkedin.com/posts/arifyali_github-arifyalicareer-coach-skill-persistent-activity-7518754393547005952-J1Zy)
+Introducing a skill that connects meeting preparation, feedback, accomplishments, and career goals in a persistent workflow.
+:::
+
+::: {.editorial-row}
+::: {.meta}
 LinkedIn · May 2026 · Data infrastructure
 :::
 ### [Building shared infrastructure for the next team](https://www.linkedin.com/posts/arifyali_datascience-datainfrastructure-machinelearning-activity-7460388398932004865-tfAe)
@@ -50,14 +58,6 @@ LinkedIn · February 2026 · Statistical methods
 :::
 ### [Relearning linear regression by building a guide](https://www.linkedin.com/posts/arifyali_github-arifyalino-nonsense-linear-regression-activity-7432446815284842497-RZVS)
 Revisiting regression fundamentals through a primer and a worked example using consumer complaint data.
-:::
-
-::: {.editorial-row}
-::: {.meta}
-LinkedIn · October 2026 · Open source · Career development
-:::
-### [Building an evidence-driven career coach](https://www.linkedin.com/posts/arifyali_github-arifyalicareer-coach-skill-persistent-activity-7518754393547005952-J1Zy)
-Introducing a skill that connects meeting preparation, feedback, accomplishments, and career goals in a persistent workflow.
 :::
 
 ## More on LinkedIn
