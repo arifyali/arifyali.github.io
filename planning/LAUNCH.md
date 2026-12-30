@@ -8,7 +8,7 @@ The user chose to make the repository public to use GitHub Pages without a paid 
 
 The default branch was renamed from `master` to `main` at the user's request. The workflow builds and deploys updates to `portfolio/` on `main`, or via manual dispatch. Only the rendered site is uploaded, not planning notes, source history, or legacy assets. Actions and Quarto are pinned.
 
-The GitHub domain binding is in place. The DNS cutover below must be saved in Squarespace before arifyali.com serves the site. HTTPS enforcement remains pending certificate issuance.
+The GitHub domain binding is in place. The user saved the DNS cutover in Squarespace, and all five records were confirmed against the authoritative DNS server. Some recursive resolvers may still cache the previous parking records. HTTPS enforcement remains pending certificate issuance.
 
 ## DNS cutover
 
@@ -27,3 +27,5 @@ Replace the www record currently pointing to ext-sq.squarespace.com. Preserve un
 Wait for DNS and GitHub certificate provisioning, then enable HTTPS enforcement. Verify the apex, www redirect, and all seven public pages over HTTPS.
 
 References: [GitHub domain configuration](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), [Pages sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+The runner image is explicitly set to Ubuntu 24.04 for repeatable builds. GitHub initially left the deployment runs queued without assigning any runner; no build-step error had occurred during that wait.
