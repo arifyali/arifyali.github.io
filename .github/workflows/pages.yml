@@ -2,7 +2,7 @@ name: Build and deploy portfolio
 
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'portfolio/**'
       - '.github/workflows/pages.yml'
@@ -40,7 +40,7 @@ jobs:
 
   deploy:
     # Enable after GitHub Pages is configured; builds can run independently.
-    if: github.ref == 'refs/heads/master' && vars.PAGES_ENABLED == 'true'
+    if: github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
     needs: build
     runs-on: ubuntu-latest
     permissions:

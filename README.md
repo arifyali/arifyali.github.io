@@ -22,7 +22,7 @@ Output lives in `portfolio/_site/` and is ignored by Git. Python or R is needed 
 
 ## Deployment
 
-`.github/workflows/pages.yml` builds on changes to the site on `master`, or on manual dispatch. It uploads only `portfolio/_site/`. Deployment runs when the repository variable `PAGES_ENABLED` is `true` and Pages is configured to use GitHub Actions. The Pages custom domain must be set to `arifyali.com`; DNS must point there before the custom-domain site works. See [launch notes](planning/LAUNCH.md) for status and setup.
+`.github/workflows/pages.yml` builds on changes to the site on `main`, or on manual dispatch. It uploads only `portfolio/_site/`. Deployment runs when the repository variable `PAGES_ENABLED` is `true` and Pages is configured to use GitHub Actions. The Pages custom domain must be set to `arifyali.com`; DNS must point there before the custom-domain site works. See [launch notes](planning/LAUNCH.md) for status and setup.
 
 The root CNAME reflects the intended domain; Actions-based Pages uses the repository Pages settings for the actual domain binding.
 
