@@ -1,37 +1,71 @@
 # Arif Ali — professional portfolio
 
-Source for [arifyali.com](https://arifyali.com), built with Quarto 1.11.10.
+Source for **[arifyali.com](https://arifyali.com)**, built with Quarto and hosted on Netlify. GitHub stores the source; Netlify builds and publishes updates automatically when changes are pushed to `main`.
 
-## Preview and edit
+## Local preview
 
-Install [Quarto](https://quarto.org/docs/get-started/), then run:
+Install [Quarto](https://quarto.org/docs/get-started/) (the production build uses **1.11.10**), then run from the repository root:
 
 ```sh
 quarto preview portfolio
 ```
 
-Edit QMD pages in `portfolio/`, styling in `portfolio/theme.scss`, and navigation in `portfolio/_quarto.yml`. Writing links can point to LinkedIn, Substack or local articles. Unfinished articles stay drafts; the supplied article template is explicitly excluded from rendering.
+The current website lives in `portfolio/`:
 
-For a production build:
+- Edit `.qmd` pages for content, including `writing.qmd` for LinkedIn, Substack, or local article links.
+- Edit `portfolio/theme.scss` for styling.
+- Edit `portfolio/_quarto.yml` for navigation and site configuration.
+- Keep unfinished articles marked as drafts. The supplied article template is explicitly excluded from rendering.
+
+To check a production build locally:
 
 ```sh
 quarto render portfolio
 ```
 
-Output lives in `portfolio/_site/` and is ignored by Git. Python or R is needed only when executing an article that uses that runtime. Commit frozen results for computational articles so routine site builds do not need those environments.
+Rendered files go to `portfolio/_site/`, which is ignored by Git. Python or R is needed only when executing an article that uses that runtime. Execute computational articles locally and commit their Quarto `_freeze` results so routine Netlify builds can reuse them without installing those environments.
 
-## Deployment
+## Publish an update
 
-Production hosting is on Netlify. The source remains in this GitHub repository, and `main` is the production branch.
+After editing and previewing the site on `main`:
 
-`netlify.toml` declares the build command (`bash scripts/netlify-build.sh`) and publish directory (`portfolio/_site`). The build script installs pinned Quarto 1.11.10 into a temporary directory and renders the website. The Git connection is configured and tested: Netlify builds and publishes pushes to `main` without depending on GitHub Actions runners.
+```sh
+git add portfolio
+git commit -m "Update portfolio content"
+git push origin main
+```
 
-Routine updates: edit the QMD content, preview with `quarto preview portfolio`, then commit and push to `main`. No Netlify dashboard work should be needed for ordinary content updates.
+Netlify receives the GitHub webhook, builds the site, and publishes the successful build. No manual upload, GitHub Actions run, or Netlify CLI command is needed for ordinary updates. A failed build leaves the previous published version live.
 
-The previous Pages workflow remains available for historical reference but its automatic push trigger is disabled during the migration. The `gh-pages` branch contains the pre-rendered diagnostic snapshot. See [launch notes](planning/LAUNCH.md) for the verified hosting state and remaining setup.
+Check build progress and logs under **Deploys** in the [Netlify project dashboard](https://app.netlify.com/projects/arifyali-portfolio).
 
-## Preserved history
+## Netlify configuration
 
-The original R Markdown site and its assets remain at the repository root, with Git history intact. They are not included in the new deployment. Always preview `portfolio/` to see the new site.
+| Setting | Value |
+| --- | --- |
+| Project | `arifyali-portfolio` |
+| Production branch | `main` |
+| Base directory | Repository root |
+| Build command | `bash scripts/netlify-build.sh` |
+| Publish directory | `portfolio/_site` |
+| Primary URL | `https://arifyali.com` |
+| Alternate URL | `https://www.arifyali.com` redirects to the primary URL |
 
-[Architecture and content notes](planning/IMPLEMENTATION.md)
+[netlify.toml](netlify.toml) defines the build command and publish directory. [scripts/netlify-build.sh](scripts/netlify-build.sh) downloads pinned Quarto 1.11.10 into a temporary directory, renders the project, and checks that drafts and planning files are excluded. Only the rendered site is published.
+
+Netlify manages the HTTPS certificate and enforces HTTPS. DNS remains managed through Squarespace, with these website records:
+
+| Type | Name | Target |
+| --- | --- | --- |
+| A | `@` | `75.2.60.5` |
+| CNAME | `www` | `arifyali-portfolio.netlify.app` |
+
+Normal content updates do not require DNS changes. Local `.netlify/` state is ignored by Git.
+
+## Original site and GitHub Pages
+
+The original R Markdown site and its assets remain at the repository root, with Git history intact. They are not deployed by Netlify; always preview `portfolio/` to see the current site.
+
+GitHub Pages is no longer the production host. Its previous workflow has no automatic push trigger, and `PAGES_ENABLED` is `false`. The `gh-pages` branch contains the historical pre-rendered troubleshooting snapshot; it is not the source for Netlify updates.
+
+See [launch notes](planning/LAUNCH.md) and [architecture and content notes](planning/IMPLEMENTATION.md) for background.
