@@ -22,9 +22,9 @@ Output lives in `portfolio/_site/` and is ignored by Git. Python or R is needed 
 
 ## Deployment
 
-Production hosting is being moved to Netlify. The source remains in this GitHub repository, and `main` is the production branch.
+Production hosting is on Netlify. The source remains in this GitHub repository, and `main` is the production branch.
 
-`netlify.toml` declares the build command (`bash scripts/netlify-build.sh`) and publish directory (`portfolio/_site`). The build script installs pinned Quarto 1.11.10 into a temporary directory and renders the website. Once the Git connection is configured, Netlify builds and publishes pushes to `main` without depending on GitHub Actions runners.
+`netlify.toml` declares the build command (`bash scripts/netlify-build.sh`) and publish directory (`portfolio/_site`). The build script installs pinned Quarto 1.11.10 into a temporary directory and renders the website. The Git connection is configured and tested: Netlify builds and publishes pushes to `main` without depending on GitHub Actions runners.
 
 Routine updates: edit the QMD content, preview with `quarto preview portfolio`, then commit and push to `main`. No Netlify dashboard work should be needed for ordinary content updates.
 

@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "path": "",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "about.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "experience.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "projects.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "writing.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "contact.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "projects/ballot-dropoff.html",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "about.html",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "experience.html",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "projects.html",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "writing.html",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "contact.html",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "path": "projects/ballot-dropoff.html",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    }
+  ],
+  "errors": [],
+  "linkedinLinks": 18,
+  "correctedDate": true,
+  "site": "https://arifyali.com"
+}
