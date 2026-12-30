@@ -1,11 +1,12 @@
 ---
 title: Contact
+description-meta: "Contact Arif Ali on LinkedIn and find his open-source work on GitHub."
 ---
 
 ::: {.lead}
-Let’s connect.
+Get in touch.
 :::
 
-For professional conversations and questions about my work, [find me on LinkedIn](https://www.linkedin.com/in/arifyali/).
+For questions about my work, or to compare notes on data science, [message me on LinkedIn](https://www.linkedin.com/in/arifyali/).
 
-For code and open-source work, [visit my GitHub profile](https://github.com/arifyali).
+Code and project details are on [GitHub](https://github.com/arifyali).

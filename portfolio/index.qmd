@@ -43,7 +43,7 @@ I've built shared analytical tools in R and Python. I care about making them eas
 Statistics · Educational resource
 :::
 ### [No-Nonsense Linear Regression](https://github.com/arifyali/no-nonsense-linear-regression)
-A linear regression primer paired with a Python notebook using CFPB consumer complaint data. Covers estimation, assumptions, diagnostics, and regularization.
+I built this to revisit linear regression properly. It pairs a guide to estimation, assumptions, diagnostics, and regularization with a Python notebook using CFPB consumer complaint data.
 
 [View repository →](https://github.com/arifyali/no-nonsense-linear-regression)
 :::
@@ -52,7 +52,7 @@ A linear regression primer paired with a Python notebook using CFPB consumer com
 Python · Experimentation · In development
 :::
 ### [No-Nonsense Experiment Analysis](https://github.com/arifyali/no_nonsense_experiment_analysis)
-A Python companion library for experimental data analysis, designed around a workflow from data preparation to statistical analysis and reporting. Components are being developed incrementally.
+I'm building a Python library for the recurring work of analyzing experiments, from data preparation to statistical analysis and reporting. It's still in development, with components being added incrementally.
 
 [View repository →](https://github.com/arifyali/no_nonsense_experiment_analysis)
 :::
@@ -68,7 +68,7 @@ Notes on shared infrastructure and the everyday work of being a data scientist.
 LinkedIn · April 2026 · Data science systems
 :::
 ### [From a model to a system others can build on](https://www.linkedin.com/posts/arifyali_datascience-mlengineering-softwareengineering-activity-7455009795016871936-cQmC)
-The difference between automating your own work and building something teammates can extend, maintain, and use independently.
+I built an automated modeling workflow that still needed me whenever someone wanted to change it. Later work taught me to pay more attention to how teammates could use and extend the code.
 :::
 
 ::: {.editorial-row}
@@ -76,7 +76,7 @@ The difference between automating your own work and building something teammates
 LinkedIn · April 2026 · Data science systems
 :::
 ### [The value of a runbook](https://www.linkedin.com/posts/arifyali_datascience-mlops-engineeringculture-activity-7448193750490669056-cagP)
-Why operational documentation preserves the assumptions and decisions that code alone cannot explain.
+After a pipeline failure, I wrote the runbook I wished we'd had. A few thoughts on documenting the assumptions and decisions that won't be obvious from the code.
 :::
 
 [Explore all writing →](writing.qmd)

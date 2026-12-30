@@ -1,23 +1,24 @@
 ---
 title: Writing
+description-meta: "Arif Ali’s writing on data science, shared infrastructure, and career development, published on LinkedIn."
 ---
 
 ::: {.lead}
-Notes on data science, systems, and working well.
+Notes on data science and the work around it.
 :::
 
-I write about building useful models, making analysis reusable, and navigating a career in data science. These posts bring together lessons from the technical work and the collaboration around it.
+I write about building models and shared tools, and about the decisions that come with a career in data science. Some posts are technical. Others are about things I've changed my mind about.
 
 ## Selected writing
 
-Published on LinkedIn. Titles are shortened for this index; each link leads to the original post.
+Each link goes to the original LinkedIn post. Some titles are shortened here.
 
 ::: {.editorial-row}
 ::: {.meta}
 LinkedIn · October 2026 · Open source · Career development
 :::
 ### [Building an evidence-driven career coach](https://www.linkedin.com/posts/arifyali_github-arifyalicareer-coach-skill-persistent-activity-7518754393547005952-J1Zy)
-Introducing a skill that connects meeting preparation, feedback, accomplishments, and career goals in a persistent workflow.
+I was taking notes after 1:1s and then rebuilding the year from memory at review time. This is the skill I built to keep feedback and accomplishments connected over time.
 :::
 
 ::: {.editorial-row}
@@ -25,7 +26,7 @@ Introducing a skill that connects meeting preparation, feedback, accomplishments
 LinkedIn · May 2026 · Data infrastructure
 :::
 ### [Building shared infrastructure for the next team](https://www.linkedin.com/posts/arifyali_datascience-datainfrastructure-machinelearning-activity-7460388398932004865-tfAe)
-Lessons from R and Python stacks: separating analysis from orchestration and designing for changing teams and workflows.
+What I learned building shared stacks in R and Python, including why I now keep analytical logic separate from orchestration.
 :::
 
 ::: {.editorial-row}
@@ -33,7 +34,7 @@ Lessons from R and Python stacks: separating analysis from orchestration and des
 LinkedIn · April 2026 · Data science systems
 :::
 ### [From a model to a system others can build on](https://www.linkedin.com/posts/arifyali_datascience-mlengineering-softwareengineering-activity-7455009795016871936-cQmC)
-The difference between automating your own work and building something teammates can extend, maintain, and use independently.
+I built an automated modeling workflow that still needed me whenever someone wanted to change it. Later work taught me to pay more attention to how teammates could use and extend the code.
 :::
 
 ::: {.editorial-row}
@@ -41,7 +42,7 @@ The difference between automating your own work and building something teammates
 LinkedIn · April 2026 · Data science systems
 :::
 ### [The value of a runbook](https://www.linkedin.com/posts/arifyali_datascience-mlops-engineeringculture-activity-7448193750490669056-cagP)
-Why operational documentation preserves the assumptions and decisions that code alone cannot explain.
+After a pipeline failure, I wrote the runbook I wished we'd had. A few thoughts on documenting the assumptions and decisions that won't be obvious from the code.
 :::
 
 ::: {.editorial-row}
@@ -49,7 +50,7 @@ Why operational documentation preserves the assumptions and decisions that code 
 LinkedIn · March 2026 · Data science practice
 :::
 ### [SQL is not a personality trait](https://www.linkedin.com/posts/arifyali_datascience-machinelearning-ai-activity-7444862642160033792-wHAO)
-A case for defining data science work through problem framing, reusable systems, and judgment rather than a preferred stack.
+I've used different languages and frameworks across teams. What has mattered most is framing the problem and knowing how much to trust the answer.
 :::
 
 ::: {.editorial-row}
@@ -57,7 +58,7 @@ A case for defining data science work through problem framing, reusable systems,
 LinkedIn · February 2026 · Statistical methods
 :::
 ### [Relearning linear regression by building a guide](https://www.linkedin.com/posts/arifyali_github-arifyalino-nonsense-linear-regression-activity-7432446815284842497-RZVS)
-Revisiting regression fundamentals through a primer and a worked example using consumer complaint data.
+My regression fundamentals had gotten rusty, so I built a guide and worked through a real dataset. Reviewing the material was part of relearning it.
 :::
 
 ## More on LinkedIn

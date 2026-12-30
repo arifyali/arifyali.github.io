@@ -1,9 +1,10 @@
 ---
 title: Projects
+description-meta: "Statistical guides and open-source tools by Arif Ali, including linear regression, experiment analysis, and career development."
 ---
 
 ::: {.lead}
-Selected projects and collaborations outside proprietary employer work.
+A few things I've built outside work.
 :::
 
 ::: {.editorial-row}
@@ -11,7 +12,7 @@ Selected projects and collaborations outside proprietary employer work.
 Statistics · Educational resource
 :::
 ### [No-Nonsense Linear Regression](https://github.com/arifyali/no-nonsense-linear-regression)
-A linear regression primer paired with a Python notebook using CFPB consumer complaint data. Covers estimation, assumptions, diagnostics, and regularization.
+I built this to revisit linear regression properly. It pairs a guide to estimation, assumptions, diagnostics, and regularization with a Python notebook using CFPB consumer complaint data.
 
 [View repository →](https://github.com/arifyali/no-nonsense-linear-regression)
 :::
@@ -20,7 +21,7 @@ A linear regression primer paired with a Python notebook using CFPB consumer com
 Python · Experimentation · In development
 :::
 ### [No-Nonsense Experiment Analysis](https://github.com/arifyali/no_nonsense_experiment_analysis)
-A Python companion library for experimental data analysis, designed around a workflow from data preparation to statistical analysis and reporting. Components are being developed incrementally.
+I'm building a Python library for the recurring work of analyzing experiments, from data preparation to statistical analysis and reporting. It's still in development, with components being added incrementally.
 
 [View repository →](https://github.com/arifyali/no_nonsense_experiment_analysis)
 :::
@@ -29,7 +30,7 @@ A Python companion library for experimental data analysis, designed around a wor
 AI workflows · Career development
 :::
 ### [Career Coach Skill](https://github.com/arifyali/career-coach-skill)
-A shared Claude Code and Codex skill for data professionals, designed to organize career evidence, feedback, meeting preparation, and progress against leveling criteria.
+I built this to keep track of what happens after a 1:1. It brings feedback, accomplishments, and meeting prep into a shared Claude Code and Codex skill, with progress tracked against your company's leveling criteria.
 
 [View repository →](https://github.com/arifyali/career-coach-skill)
 :::
@@ -41,9 +42,7 @@ A shared Claude Code and Codex skill for data professionals, designed to organiz
 2020 · Civic technology · R Shiny
 :::
 ### [Ballot-dropoff locator](projects/ballot-dropoff.qmd)
-A prototype for locating mail-in ballot dropoff sites, followed by collaboration with volunteers through Tech for Campaigns.
+An R Shiny prototype I built to help people find mail-in ballot dropoff sites in 2020. I later worked with volunteers through Tech for Campaigns to develop it further.
 
 [Read the project overview →](projects/ballot-dropoff.qmd)
 :::
-
-Future open-source projects and reproducible analyses will appear here when they are ready to share.

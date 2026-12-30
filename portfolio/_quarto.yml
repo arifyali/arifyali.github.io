@@ -13,7 +13,7 @@ website:
   draft-mode: gone
   title: "Arif Ali"
   favicon: assets/causali-logo.webp
-  description: "Applied machine learning, causal inference, experimentation, and decision systems."
+  description: "Applied machine learning, causal inference, and scalable data science systems."
   navbar:
     background: light
     logo: assets/causali-logo.webp
@@ -27,7 +27,7 @@ website:
       - writing.qmd
       - contact.qmd
   page-footer:
-    left: "Arif Ali · Data science & decision systems"
+    left: "Arif Ali · Machine learning & data science systems"
     right:
       - text: GitHub
         href: https://github.com/arifyali

@@ -1,9 +1,10 @@
 ---
 title: Experience
+description-meta: "Arif Ali’s experience in applied machine learning, statistics, and data science infrastructure at Signifyd and Amazon."
 ---
 
 ::: {.lead}
-Nearly a decade of industry experience spanning applied machine learning, statistical inference, experimentation, analytics, and decision systems.
+I've spent nearly a decade working on applied machine learning, experimentation, and data science systems.
 :::
 
 ## Signifyd
@@ -11,9 +12,8 @@ Nearly a decade of industry experience spanning applied machine learning, statis
 **Senior Data Scientist · November 2026–Present**  
 Applied Decision Science
 
-My work focuses on machine learning and risk decisioning in e-commerce, including:
+I work on machine learning and risk decisioning for e-commerce. My work includes:
 
-- Applied machine learning and risk decisioning.
 - Model evaluation and lifecycle management.
 - Feature engineering and experimentation.
 - Data science workflow automation and standardization.
@@ -22,7 +22,7 @@ My work focuses on machine learning and risk decisioning in e-commerce, includin
 
 **Data Scientist · January 2017–June 2026**
 
-Over nine years of experience across five organizations, applying statistical methods, machine learning and scalable data science systems to a diverse range of business problems.
+I spent over nine years at Amazon across five organizations. The work ranged from statistical analysis to machine learning and the systems needed to run it at scale.
 
 - **Amazon Advertising:** Experimental design, A/B testing, graph-based interference mitigation, causal inference using propensity score matching, ordinary least squares and Double Machine Learning, automated statistical analysis frameworks and LLM-based application prototyping.
 - **Amazon Care:** Clinical demand forecasting using Prophet, model serialization, inference optimization and machine learning infrastructure supporting telemedicine.
