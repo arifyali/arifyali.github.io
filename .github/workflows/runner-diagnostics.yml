@@ -1,0 +1,17 @@
+name: Runner scheduling diagnostic
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 2
+    steps:
+      - name: Confirm runner starts
+        run: echo "Linux runner started"
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 2
+    steps:
+      - name: Confirm runner starts
+        run: echo "macOS runner started"
