@@ -1,14 +1,21 @@
 ---
 title: About
+description-meta: "Arif Ali’s background in statistical methods, applied machine learning, and data science infrastructure across industries."
 ---
 
 ::: {.lead}
-I'm Arif Ali, a Seattle-based Senior Data Scientist with a strong statistical foundation and experience across industries, analytical methods, and decision systems.
+I'm Arif Ali, a Senior Data Scientist in Seattle. I have a background in statistics and an increasing focus on scalable machine learning and data science systems.
 :::
 
-I currently work in Applied Decision Science at Signifyd, focused on machine learning and risk decisioning in e-commerce. Previously, I spent approximately nine years at Amazon across advertising, healthcare, customer experience, AWS hardware engineering, and transaction risk management.
+At Signifyd, I work in Applied Decision Science on machine learning and risk decisioning in e-commerce. That includes model evaluation, feature engineering, and the workflows for developing and maintaining models.
 
-My interests increasingly center on building scalable data science systems, improving model development workflows, and bridging the gap between statistical methodology and production machine learning.
+Before that, I spent over nine years at Amazon across advertising, healthcare, customer support, AWS hardware engineering, and transaction risk. The problems varied: clinical demand forecasting, NLP, experimentation, and causal inference. I also worked on batch inference pipelines and reusable analytical frameworks.
+
+## How I think about the work
+
+I've built shared tools in both R and Python. One lesson I keep coming back to: a system needs to be usable by someone who wasn't there when it was built. That means paying attention to documentation and making the code easy to extend.
+
+Keeping analytical logic separate from orchestration is one way I've approached that. Teams and tools change. I want the systems I build to leave room for that.
 
 ## Education
 
@@ -18,12 +25,12 @@ Master of Science in Analytics
 **University of California, Berkeley**  
 Bachelor of Arts in Statistics
 
-## Research and professional interests
+## What I'm interested in
 
-- Scalable machine learning and decision systems.
-- Practical applications of causal inference.
-- Reproducible experimentation frameworks.
-- Automation of data science workflows.
-- Machine learning applications in healthcare, fintech, and commerce.
+- Scalable machine learning and the work of evaluating and maintaining models.
+- Shared data science tools that teams can adapt to new problems.
+- Causal inference and reproducible experimentation.
+- Where automation and LLMs are useful in analytical workflows.
+- Applying machine learning across healthcare, fintech, and commerce.
 
 [View my experience →](experience.qmd)

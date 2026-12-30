@@ -1,16 +1,17 @@
 ---
-pagetitle: "Arif Ali | Data science & decision systems"
+pagetitle: "Arif Ali | Machine learning & data science systems"
+description: "Arif Ali is a Seattle-based Senior Data Scientist working on scalable machine learning and data science systems that teams can use and extend."
 ---
 
 ::: {.hero}
 ::: {.eyebrow}
-Data science & decision systems
+Machine learning & data science systems
 :::
 
-# Turning data into better decisions.
+# Building scalable machine learning systems.
 
 ::: {.lead}
-I'm Arif Ali, a Seattle-based Senior Data Scientist with nearly a decade of experience across applied machine learning, statistical inference, experimentation, and decision systems.
+I'm Arif Ali, a Senior Data Scientist in Seattle. I work on applied machine learning and the data science infrastructure that helps teams use it.
 :::
 
 ::: {.hero-links}
@@ -22,16 +23,16 @@ I'm Arif Ali, a Seattle-based Senior Data Scientist with nearly a decade of expe
 Currently at **Signifyd** · Previously **Amazon** · Georgetown **MS, Analytics** · Berkeley **BA, Statistics**
 :::
 
-## A practical perspective on data science
+## What I work on
 
 ::: {.columns}
 ::: {.column width="50%"}
-### Models, evidence, and decisions
-My work spans machine learning, experimentation, and causal inference across commerce, advertising, healthcare, and customer experience.
+### Applied machine learning
+I've worked on NLP, classification, forecasting, and model evaluation. That includes the practical work of optimizing inference and running predictions in large batches.
 :::
 ::: {.column width="50%"}
-### Systems that support the work
-I’m increasingly focused on scalable data science systems, better model development workflows, and the connection between statistical methodology and production machine learning.
+### Data science systems
+I've built shared analytical tools in R and Python. I care about making them easy for teammates to use and extend as the work changes.
 :::
 :::
 
@@ -60,7 +61,7 @@ A Python companion library for experimental data analysis, designed around a wor
 
 ## Notes from practice
 
-Writing on building useful data science systems and making the work easier to share.
+Notes on shared infrastructure and the everyday work of being a data scientist.
 
 ::: {.editorial-row}
 ::: {.meta}
