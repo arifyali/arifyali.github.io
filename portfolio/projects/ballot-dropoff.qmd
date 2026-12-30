@@ -1,0 +1,21 @@
+---
+title: "Ballot-dropoff locator"
+description: "An R Shiny prototype and civic technology collaboration."
+categories: [Civic technology, R Shiny]
+---
+
+::: {.meta}
+2020 · Personal project and volunteer collaboration
+:::
+
+I prototyped a mail-in ballot dropoff tool in R Shiny during the 2020 election. I subsequently worked with volunteers through Tech for Campaigns to develop it into a fuller product.
+
+This project was documented on the original version of my personal website. A more detailed case study will be added after reviewing the available public materials.
+
+## Project reference
+
+[Tech for Campaigns: Open-sourcing our ballot dropoff locator tool](https://medium.com/techforcampaigns/open-sourcing-our-ballot-dropoff-locator-tool-8b4d5ad294c3)
+
+The linked article is a historical reference; the original tool's current availability has not been verified.
+
+[← All projects](../projects.qmd)

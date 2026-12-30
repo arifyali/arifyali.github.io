@@ -1,0 +1,29 @@
+---
+title: About
+---
+
+::: {.lead}
+I'm Arif Ali, a Seattle-based Senior Data Scientist with a strong statistical foundation and experience across industries, analytical methods, and decision systems.
+:::
+
+I currently work in Applied Decision Science at Signifyd, focused on machine learning and risk decisioning in e-commerce. Previously, I spent approximately nine years at Amazon across advertising, healthcare, customer experience, AWS hardware engineering, and transaction risk management.
+
+My interests increasingly center on building scalable data science systems, improving model development workflows, and bridging the gap between statistical methodology and production machine learning.
+
+## Education
+
+**Georgetown University**  
+Master of Science in Analytics
+
+**University of California, Berkeley**  
+Bachelor of Arts in Statistics
+
+## Research and professional interests
+
+- Scalable machine learning and decision systems.
+- Practical applications of causal inference.
+- Reproducible experimentation frameworks.
+- Automation of data science workflows.
+- Machine learning applications in healthcare, fintech, and commerce.
+
+[View my experience →](experience.qmd)

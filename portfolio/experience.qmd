@@ -1,0 +1,44 @@
+---
+title: Experience
+---
+
+::: {.lead}
+Nearly a decade of industry experience spanning applied machine learning, statistical inference, experimentation, analytics, and decision systems.
+:::
+
+## Signifyd
+
+**Senior Data Scientist · November 2026–Present**  
+Applied Decision Science
+
+My work focuses on machine learning and risk decisioning in e-commerce, including:
+
+- Applied machine learning and risk decisioning.
+- Model evaluation and lifecycle management.
+- Feature engineering and experimentation.
+- Data science workflow automation and standardization.
+
+## Amazon
+
+**Data Scientist · January 2017–June 2026**
+
+Approximately nine years across multiple organizations and business domains:
+
+- **Amazon Advertising:** experimentation, measurement, and causal inference.
+- **Amazon Care:** healthcare analytics and applied data science.
+- **Digital customer experience and support:** analytics.
+- **AWS Hardware Engineering:** analytics and data science.
+- **Transaction Risk Management Systems:** risk analytics.
+
+## Technical expertise
+
+- Applied machine learning and statistical modeling.
+- Experimental design and A/B testing.
+- Causal inference and observational studies.
+- Model evaluation and lifecycle management.
+- Data science infrastructure and automation.
+
+**Languages and distributed computing:** Python, R, SQL, PySpark, and Spark SQL.  
+**Platforms:** AWS and Databricks.
+
+[Connect with me on LinkedIn →](https://www.linkedin.com/in/arifyali/)

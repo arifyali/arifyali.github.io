@@ -1,0 +1,81 @@
+---
+pagetitle: "Arif Ali | Data science & decision systems"
+---
+
+::: {.hero}
+::: {.eyebrow}
+Data science & decision systems
+:::
+
+# Turning data into better decisions.
+
+::: {.lead}
+I'm Arif Ali, a Seattle-based Senior Data Scientist with nearly a decade of experience across applied machine learning, statistical inference, experimentation, and decision systems.
+:::
+
+::: {.hero-links}
+[Explore my experience](experience.qmd) [Get in touch →](contact.qmd)
+:::
+:::
+
+::: {.context}
+Currently at **Signifyd** · Previously **Amazon** · Georgetown **MS, Analytics** · Berkeley **BA, Statistics**
+:::
+
+## A practical perspective on data science
+
+::: {.columns}
+::: {.column width="50%"}
+### Models, evidence, and decisions
+My work spans machine learning, experimentation, and causal inference across commerce, advertising, healthcare, and customer experience.
+:::
+::: {.column width="50%"}
+### Systems that support the work
+I’m increasingly focused on scalable data science systems, better model development workflows, and the connection between statistical methodology and production machine learning.
+:::
+:::
+
+## Selected work
+
+::: {.editorial-row}
+::: {.meta}
+Statistics · Educational resource
+:::
+### [No-Nonsense Linear Regression](https://github.com/arifyali/no-nonsense-linear-regression)
+A linear regression primer paired with a Python notebook using CFPB consumer complaint data. Covers estimation, assumptions, diagnostics, and regularization.
+
+[View repository →](https://github.com/arifyali/no-nonsense-linear-regression)
+:::
+::: {.editorial-row}
+::: {.meta}
+Python · Experimentation · In development
+:::
+### [No-Nonsense Experiment Analysis](https://github.com/arifyali/no_nonsense_experiment_analysis)
+A Python companion library for experimental data analysis, designed around a workflow from data preparation to statistical analysis and reporting. Components are being developed incrementally.
+
+[View repository →](https://github.com/arifyali/no_nonsense_experiment_analysis)
+:::
+
+[Explore all projects →](projects.qmd)
+
+## Notes from practice
+
+Writing on building useful data science systems and making the work easier to share.
+
+::: {.editorial-row}
+::: {.meta}
+LinkedIn · April 2026 · Data science systems
+:::
+### [From a model to a system others can build on](https://www.linkedin.com/posts/arifyali_datascience-mlengineering-softwareengineering-activity-7455009795016871936-cQmC)
+The difference between automating your own work and building something teammates can extend, maintain, and use independently.
+:::
+
+::: {.editorial-row}
+::: {.meta}
+LinkedIn · April 2026 · Data science systems
+:::
+### [The value of a runbook](https://www.linkedin.com/posts/arifyali_datascience-mlops-engineeringculture-activity-7448193750490669056-cagP)
+Why operational documentation preserves the assumptions and decisions that code alone cannot explain.
+:::
+
+[Explore all writing →](writing.qmd)

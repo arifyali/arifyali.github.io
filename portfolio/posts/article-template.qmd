@@ -1,0 +1,20 @@
+---
+title: "Article title"
+description: "Add a concise description."
+draft: true
+categories: [Experimentation]
+---
+
+<!-- Draft template. Replace with reviewed original content before publishing. -->
+
+## Question
+
+[What decision or technical question does this article address?]
+
+## Approach
+
+[Describe the method, assumptions, and public or synthetic data.]
+
+## Limitations
+
+[Explain what the evidence supports and where it stops.]

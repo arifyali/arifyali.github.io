@@ -1,0 +1,201 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "path": "index.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 1440,
+      "path": "about.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 1440,
+      "path": "experience.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 1440,
+      "path": "projects.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 1440,
+      "path": "writing.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 1440,
+      "path": "contact.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 1440,
+      "path": "projects/ballot-dropoff.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "index.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "about.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "experience.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "projects.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "writing.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "contact.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 390,
+      "path": "projects/ballot-dropoff.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "index.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "about.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "experience.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "projects.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "writing.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "contact.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    },
+    {
+      "width": 320,
+      "path": "projects/ballot-dropoff.html",
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "lang": "en",
+      "missingImageAlt": 0
+    }
+  ],
+  "errors": [],
+  "broken": [],
+  "mobileMenuVisible": true,
+  "keyboardFocus": {
+    "tag": "A",
+    "text": "Home"
+  },
+  "draftPublished": false
+}

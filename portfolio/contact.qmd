@@ -1,0 +1,11 @@
+---
+title: Contact
+---
+
+::: {.lead}
+Let’s connect.
+:::
+
+For professional conversations and questions about my work, [find me on LinkedIn](https://www.linkedin.com/in/arifyali/).
+
+For code and open-source work, [visit my GitHub profile](https://github.com/arifyali).

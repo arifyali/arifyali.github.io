@@ -1,0 +1,39 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+    - "!posts/article-template.qmd"
+    - "projects/**/*.qmd"
+website:
+  site-url: https://arifyali.com
+  draft-mode: gone
+  title: "Arif Ali"
+  description: "Applied machine learning, causal inference, experimentation, and decision systems."
+  navbar:
+    background: light
+    left:
+      - text: Home
+        href: index.qmd
+      - about.qmd
+      - experience.qmd
+      - projects.qmd
+      - writing.qmd
+      - contact.qmd
+  page-footer:
+    left: "Arif Ali · Data science & decision systems"
+    right:
+      - text: GitHub
+        href: https://github.com/arifyali
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/arifyali/
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false
+    lang: en
+    respect-user-color-scheme: false
+    link-external-newwindow: false
+execute:
+  freeze: auto

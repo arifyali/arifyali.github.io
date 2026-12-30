@@ -1,0 +1,49 @@
+---
+title: Projects
+---
+
+::: {.lead}
+Selected projects and collaborations outside proprietary employer work.
+:::
+
+::: {.editorial-row}
+::: {.meta}
+Statistics · Educational resource
+:::
+### [No-Nonsense Linear Regression](https://github.com/arifyali/no-nonsense-linear-regression)
+A linear regression primer paired with a Python notebook using CFPB consumer complaint data. Covers estimation, assumptions, diagnostics, and regularization.
+
+[View repository →](https://github.com/arifyali/no-nonsense-linear-regression)
+:::
+::: {.editorial-row}
+::: {.meta}
+Python · Experimentation · In development
+:::
+### [No-Nonsense Experiment Analysis](https://github.com/arifyali/no_nonsense_experiment_analysis)
+A Python companion library for experimental data analysis, designed around a workflow from data preparation to statistical analysis and reporting. Components are being developed incrementally.
+
+[View repository →](https://github.com/arifyali/no_nonsense_experiment_analysis)
+:::
+::: {.editorial-row}
+::: {.meta}
+AI workflows · Career development
+:::
+### [Career Coach Skill](https://github.com/arifyali/career-coach-skill)
+A shared Claude Code and Codex skill for data professionals, designed to organize career evidence, feedback, meeting preparation, and progress against leveling criteria.
+
+[View repository →](https://github.com/arifyali/career-coach-skill)
+:::
+
+## Earlier work
+
+::: {.editorial-row}
+::: {.meta}
+2020 · Civic technology · R Shiny
+:::
+### [Ballot-dropoff locator](projects/ballot-dropoff.qmd)
+A prototype for locating mail-in ballot dropoff sites, followed by collaboration with volunteers through Tech for Campaigns.
+
+[Read the project overview →](projects/ballot-dropoff.qmd)
+:::
+
+Future open-source projects and reproducible analyses will appear here when they are ready to share.

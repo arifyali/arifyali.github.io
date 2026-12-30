@@ -1,0 +1,30 @@
+[
+  {
+    "path": "index.html",
+    "violations": []
+  },
+  {
+    "path": "about.html",
+    "violations": []
+  },
+  {
+    "path": "experience.html",
+    "violations": []
+  },
+  {
+    "path": "projects.html",
+    "violations": []
+  },
+  {
+    "path": "writing.html",
+    "violations": []
+  },
+  {
+    "path": "contact.html",
+    "violations": []
+  },
+  {
+    "path": "projects/ballot-dropoff.html",
+    "violations": []
+  }
+]
