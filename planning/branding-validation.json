@@ -113,12 +113,9 @@
     {
       "url": "http://127.0.0.1:8765/assets/causali-logo.webp",
       "status": 200
-    },
-    {
-      "url": "http://127.0.0.1:8765/assets/fonts/manrope-latin.woff2",
-      "status": 200
     }
   ],
+  "externalFonts": [],
   "failed": [],
   "nestedLogoHref": "http://127.0.0.1:8765/",
   "nestedFontLoaded": true,
