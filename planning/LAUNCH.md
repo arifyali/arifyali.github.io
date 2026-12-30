@@ -1,31 +1,30 @@
 # Launch setup
 
-User approved pushing and publishing to arifyali.com on December 30, 2026.
+The user approved Netlify hosting and automatic deployment from GitHub main on December 30, 2026, after the GitHub runner investigation below.
 
-## GitHub setup
+## Netlify setup in progress
 
-The user chose to make the repository public to use GitHub Pages without a paid plan. The repository is now public; Pages is enabled with build type `workflow`, custom domain `arifyali.com`, and repository variable `PAGES_ENABLED=true`.
+- Team: arifyali (existing Free team).
+- Project: arifyali-portfolio.
+- Site ID: 0469455d-c0b0-4b3a-9b6f-72e38ef95fa2.
+- Intended production domain: arifyali.com.
+- Source: arifyali/arifyali.github.io, branch main.
+- Build: bash scripts/netlify-build.sh.
+- Publish directory: portfolio/_site.
+- Quarto version: 1.11.10; no application framework or npm dependency is required by the website.
 
-The default branch was renamed from `master` to `main` at the user's request. The workflow builds and deploys updates to `portfolio/` on `main`, or via manual dispatch. Only the rendered site is uploaded, not planning notes, source history, or legacy assets. Actions and Quarto are pinned.
+The Netlify configuration has been prepared and schema-validated. Git linking, successful deployment and the custom-domain cutover must be verified before marking launch complete. Netlify CLI state is ignored by Git.
 
-The GitHub domain binding is in place. The user saved the DNS cutover in Squarespace, and all five records were confirmed against the authoritative DNS server. Some recursive resolvers may still cache the previous parking records. HTTPS enforcement remains pending certificate issuance.
+## GitHub runner investigation
 
-## DNS cutover
+The original workflow remained queued for over 40 minutes without a runner or any executed steps. Independent echo-only Linux and macOS jobs also remained queued. The built-in Pages workflow for pre-rendered HTML was tested and also did not receive a runner. Repository Actions are enabled; no active workflows across the user's owned repositories were consuming runner concurrency. No approval blockers or diagnostic annotations were exposed by the API. The user reported no billing warning.
 
-Once GitHub has accepted the domain, replace the four Squarespace A records for host `@` with:
+The underlying GitHub scheduling cause is unconfirmed; only GitHub can inspect its internal scheduler/account state. A support report has been prepared separately. No ticket number has been received.
 
-| Type | Host | Value |
-| --- | --- | --- |
-| A | @ | 185.199.108.153 |
-| A | @ | 185.199.109.153 |
-| A | @ | 185.199.110.153 |
-| A | @ | 185.199.111.153 |
-| CNAME | www | arifyali.github.io |
+The repository remains public with default branch main and full original Git history. Pages was temporarily switched to the gh-pages snapshot for testing. PAGES_ENABLED is false, and the old custom workflow no longer triggers automatically on pushes. The DNS records still point at GitHub until Netlify accepts the domain and supplies the replacement records.
 
-Replace the www record currently pointing to ext-sq.squarespace.com. Preserve unrelated MX, TXT, mail, verification and other host records. No nameserver change is needed. No AAAA records were returned during inspection; if any are later found pointing elsewhere, resolve them before cutover.
+## Domain state before Netlify cutover
 
-Wait for DNS and GitHub certificate provisioning, then enable HTTPS enforcement. Verify the apex, www redirect, and all seven public pages over HTTPS.
+The user saved four GitHub Pages A records at @ (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and www CNAME arifyali.github.io. These were verified at the authoritative DNS server. The _domainconnect record was retained. No email or unrelated DNS records were changed.
 
-References: [GitHub domain configuration](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), [Pages sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
-
-The runner image is explicitly set to Ubuntu 24.04 for repeatable builds. GitHub initially left the deployment runs queued without assigning any runner; no build-step error had occurred during that wait.
+Replace only website hosting records when Netlify's project and domain configuration are verified. Keep existing Squarespace nameservers and unrelated records. Record the final targets and HTTPS verification here after cutover.

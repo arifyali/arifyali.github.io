@@ -22,9 +22,13 @@ Output lives in `portfolio/_site/` and is ignored by Git. Python or R is needed 
 
 ## Deployment
 
-`.github/workflows/pages.yml` builds on changes to the site on `main`, or on manual dispatch. It uploads only `portfolio/_site/`. Deployment runs when the repository variable `PAGES_ENABLED` is `true` and Pages is configured to use GitHub Actions. The Pages custom domain must be set to `arifyali.com`; DNS must point there before the custom-domain site works. See [launch notes](planning/LAUNCH.md) for status and setup.
+Production hosting is being moved to Netlify. The source remains in this GitHub repository, and `main` is the production branch.
 
-The root CNAME reflects the intended domain; Actions-based Pages uses the repository Pages settings for the actual domain binding.
+`netlify.toml` declares the build command (`bash scripts/netlify-build.sh`) and publish directory (`portfolio/_site`). The build script installs pinned Quarto 1.11.10 into a temporary directory and renders the website. Once the Git connection is configured, Netlify builds and publishes pushes to `main` without depending on GitHub Actions runners.
+
+Routine updates: edit the QMD content, preview with `quarto preview portfolio`, then commit and push to `main`. No Netlify dashboard work should be needed for ordinary content updates.
+
+The previous Pages workflow remains available for historical reference but its automatic push trigger is disabled during the migration. The `gh-pages` branch contains the pre-rendered diagnostic snapshot. See [launch notes](planning/LAUNCH.md) for the verified hosting state and remaining setup.
 
 ## Preserved history
 

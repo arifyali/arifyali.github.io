@@ -5,3 +5,5 @@
 .DS_store
 portfolio/_site/
 portfolio/.quarto/
+
+.netlify/
