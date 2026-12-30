@@ -22,23 +22,22 @@ My work focuses on machine learning and risk decisioning in e-commerce, includin
 
 **Data Scientist · January 2017–June 2026**
 
-Approximately nine years across multiple organizations and business domains:
+Over nine years of experience across five organizations, applying statistical methods, machine learning and scalable data science systems to a diverse range of business problems.
 
-- **Amazon Advertising:** experimentation, measurement, and causal inference.
-- **Amazon Care:** healthcare analytics and applied data science.
-- **Digital customer experience and support:** analytics.
-- **AWS Hardware Engineering:** analytics and data science.
-- **Transaction Risk Management Systems:** risk analytics.
+- **Amazon Advertising:** Experimental design, A/B testing, graph-based interference mitigation, causal inference using propensity score matching, ordinary least squares and Double Machine Learning, automated statistical analysis frameworks and LLM-based application prototyping.
+- **Amazon Care:** Clinical demand forecasting using Prophet, model serialization, inference optimization and machine learning infrastructure supporting telemedicine.
+- **Device, Digital, and Alexa Support (D2AS):** Natural language processing, binary and multiclass classification, automated machine learning, model evaluation and large-scale batch inference pipelines.
+- **AWS Hardware Engineering:** Time-series analysis, statistical process control, exponential moving averages, Western Electric Rules, anomaly detection and automated remediation workflows.
+- **Transaction Risk Management Systems (TRMS):** Fraud analytics, transaction risk assessment, rule-based decision systems and interactive fraud investigation tools using R Shiny.
 
 ## Technical expertise
 
-- Applied machine learning and statistical modeling.
-- Experimental design and A/B testing.
-- Causal inference and observational studies.
-- Model evaluation and lifecycle management.
-- Data science infrastructure and automation.
-
-**Languages and distributed computing:** Python, R, SQL, PySpark, and Spark SQL.  
-**Platforms:** AWS and Databricks.
+- **Machine learning:** Classification, natural language processing, feature engineering, time-series forecasting and automated machine learning.
+- **Statistics and causal inference:** Experimental design, A/B testing, regression analysis, propensity score matching, Double Machine Learning and statistical process control.
+- **Generative AI and LLMs:** Prompt engineering, contextual prompting, LangChain and LLM-based application prototyping.
+- **Data science infrastructure:** Batch inference, model lifecycle management, workflow orchestration, automation and reproducible analytical frameworks.
+- **Programming and distributed computing:** Python, R, SQL, PySpark and Spark SQL.
+- **Cloud and ML platforms:** AWS, SageMaker and Databricks.
+- **AI-assisted development:** Claude Code, OpenAI Codex, Amazon Kiro and ChatGPT.
 
 [Connect with me on LinkedIn →](https://www.linkedin.com/in/arifyali/)
