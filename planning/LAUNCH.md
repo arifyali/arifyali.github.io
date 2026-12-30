@@ -2,7 +2,7 @@
 
 The user approved Netlify hosting and automatic deployment from GitHub main on December 30, 2026, after the GitHub runner investigation below.
 
-## Netlify setup in progress
+## Netlify deployment
 
 - Team: arifyali (existing Free team).
 - Project: arifyali-portfolio.
@@ -13,7 +13,11 @@ The user approved Netlify hosting and automatic deployment from GitHub main on D
 - Publish directory: portfolio/_site.
 - Quarto version: 1.11.10; no application framework or npm dependency is required by the website.
 
-The Netlify configuration has been prepared and schema-validated. Git linking, successful deployment and the custom-domain cutover must be verified before marking launch complete. Netlify CLI state is ignored by Git.
+The configuration has been schema-validated and the site has been built and published successfully on Netlify. All seven public pages passed desktop/mobile checks; 18 writing links and the corrected Amazon date were verified.
+
+Netlify is linked to the GitHub repository with production branch main, build command bash scripts/netlify-build.sh, publish directory portfolio/_site, and stop_builds=false. GitHub webhook 731927929 is active for push/pull_request/delete events, and the Netlify deploy key is read-only. Local Netlify CLI state is ignored by Git.
+
+The domain arifyali.com is registered on this project with alias www.arifyali.com. DNS cutover and custom-domain HTTPS verification remain in progress.
 
 ## GitHub runner investigation
 
@@ -28,3 +32,7 @@ The repository remains public with default branch main and full original Git his
 The user saved four GitHub Pages A records at @ (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and www CNAME arifyali.github.io. These were verified at the authoritative DNS server. The _domainconnect record was retained. No email or unrelated DNS records were changed.
 
 Replace only website hosting records when Netlify's project and domain configuration are verified. Keep existing Squarespace nameservers and unrelated records. Record the final targets and HTTPS verification here after cutover.
+
+## Netlify DNS destination
+
+Replace the four GitHub A records with a single A record at @ pointing to 75.2.60.5. Set www CNAME to arifyali-portfolio.netlify.app. Preserve the Squarespace nameservers, _domainconnect and unrelated records. These targets are from Netlify's official external-DNS documentation; no nameserver migration is needed.
