@@ -11,7 +11,7 @@ I write about building models and shared tools, and about the decisions that com
 
 ## Selected writing
 
-Each link goes to the original LinkedIn post. Some titles are shortened here.
+Each link goes to the original post. Some titles are shortened here.
 
 ::: {.editorial-row}
 ::: {.meta}
