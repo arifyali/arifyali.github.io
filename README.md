@@ -31,7 +31,7 @@ Read [WRITING_STYLE.md](WRITING_STYLE.md) before changing page copy or article s
 
 ## CausAli on Substack
 
-[arifyali.com/causali](https://arifyali.com/causali) redirects to [causali.substack.com](https://causali.substack.com/). The Writing page uses the `/causali` link. `netlify.toml` also forwards paths below it, so a future link such as `/causali/p/post-slug` keeps its path when redirecting to Substack.
+[arifyali.com/causali](https://arifyali.com/causali) redirects to [causali.substack.com](https://causali.substack.com/). CausAli is intentionally unlisted on the Writing page until at least two articles are published on Substack. `netlify.toml` also forwards paths below it, so a future link such as `/causali/p/post-slug` keeps its path when redirecting to Substack.
 
 Both rules use temporary HTTP 302 redirects so the destination can change later. To update it, edit the `to` values in both rules and push to `main`. Netlify handles these redirects; a plain Quarto preview does not.
 
