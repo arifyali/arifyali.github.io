@@ -1,6 +1,6 @@
 ---
 title: Contact
-description-meta: "Contact Arif Ali on LinkedIn and find his open-source work on GitHub."
+description-meta: "Contact Arif Ali on LinkedIn, explore mentorship opportunities, and find his open-source work on GitHub."
 ---
 
 ::: {.lead}
@@ -8,5 +8,7 @@ Get in touch.
 :::
 
 For questions about my work, or to compare notes on data science, [message me on LinkedIn](https://www.linkedin.com/in/arifyali/).
+
+For mentorship opportunities, visit [mentors.to/arifyali](https://mentors.to/arifyali).
 
 Code and project details are on [GitHub](https://github.com/arifyali).
